@@ -1,46 +1,23 @@
-# Twenty3 – AI Virtual Mouse
+# An AI Virtual Mouse and Keyboard
 
-## Project Description
-Twenty3 is a capstone project that uses AI and hand gesture recognition to control a computer mouse using a webcam.
+A Windows webcam-based hand gesture controller using MediaPipe, OpenCV and PyAutoGUI, with a Tkinter desktop launcher and virtual keyboard.
 
-## Features
-- Real-time hand tracking
-- Mouse cursor movement
-- Left click
-- Right click
-- Scroll up and down
-- Pause and resume
+## Setup
+Use Windows, Python 3.11, a webcam and internet access for the first model download.
 
-## Technologies Used
-- Python 3.11
-- OpenCV
-- MediaPipe
-- PyAutoGUI
-
-## Installation
-Install the required libraries:
-
-```bash
-py -3.11 -m pip install -r requirements.txt
+```sh
+python -m pip install -r requirements.txt
+python app.py
 ```
 
-## How to Run
-```bash
-py -3.11 "twenty3_accurate_mouse (1).py"
-```
+Alternatively, run `python launcher.py` if uv is installed at `%USERPROFILE%\.local\bin\uv.exe`.
 
-## Hand Gestures
-- Index finger: Move mouse
-- Thumb + Index finger: Left click
-- Thumb + Middle finger: Right click
-- V sign: Scroll up and down
+## Controls
+- Index finger: cursor movement
+- Thumb and index pinch: left click
+- Thumb and middle pinch: right click
+- V sign: scrolling
+- Point and pinch: virtual keyboard selection
+- K: toggle keyboard; T: test cursor; Q: quit (camera window focused)
 
-## Keyboard Controls
-- P: Pause or resume
-- Q: Quit
-
-## System Requirements
-- Windows computer
-- Webcam
-- Python 3.11
-- Internet connection for initial setup
+The hand landmark model is downloaded automatically when missing. Move the physical mouse to the top-left corner to trigger PyAutoGUI's emergency stop.
